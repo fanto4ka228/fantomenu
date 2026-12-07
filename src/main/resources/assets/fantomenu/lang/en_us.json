@@ -1,0 +1,8 @@
+{
+  "category.fantomenu": "Fanto Menu",
+  "key.fantomenu.open": "Open menu",
+  "key.fantomenu.swap_hand": "Swap main hand",
+  "menu.fantomenu.swap": "Hand swap: %s",
+  "menu.fantomenu.bind": "Swap key: %s",
+  "menu.fantomenu.press_key": "> press a key <"
+}

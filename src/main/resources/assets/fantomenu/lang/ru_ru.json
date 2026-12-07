@@ -1,0 +1,8 @@
+{
+  "category.fantomenu": "Fanto Menu",
+  "key.fantomenu.open": "Открыть меню",
+  "key.fantomenu.swap_hand": "Сменить ведущую руку",
+  "menu.fantomenu.swap": "Смена рук: %s",
+  "menu.fantomenu.bind": "Бинд смены: %s",
+  "menu.fantomenu.press_key": "> нажмите клавишу <"
+}

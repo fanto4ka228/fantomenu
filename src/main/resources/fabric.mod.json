@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fantomenu",
+  "version": "${version}",
+  "name": "Fanto Menu",
+  "description": "Меню со сменой ведущей руки по бинду",
+  "authors": ["fanto4ka228"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.fanto4ka228.fantomenu.FantoMenuClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
